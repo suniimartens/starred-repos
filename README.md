@@ -265,6 +265,7 @@
 
 ## Shell 
 
+- [LordShadow011/miku-teto-pppp-grub](https://github.com/LordShadow011/miku-teto-pppp-grub) - Tema para GRUB estilo visual novel con Miku y Teto. Teto aparece al elegir Linux, Miku al elegir Windows y las dos juntas en las opciones avanzadas. Incluye pantallas de carga y fondo para la consola.
 - [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) - 🖥 📊 🕹 🛠 A curated list of command line apps
 - [BreadOnPenguins/scripts](https://github.com/BreadOnPenguins/scripts) - my scripts!
 - [LinuxDroidMaster/Termux-Desktops](https://github.com/LinuxDroidMaster/Termux-Desktops) - Collection of scripts to launch Desktops with audio in Termux X11 and how to use hardware acceleration
