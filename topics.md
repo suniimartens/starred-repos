@@ -436,6 +436,7 @@
 
 ## others 
 
+- [LordShadow011/miku-teto-pppp-grub](https://github.com/LordShadow011/miku-teto-pppp-grub) - Tema para GRUB estilo visual novel con Miku y Teto. Teto aparece al elegir Linux, Miku al elegir Windows y las dos juntas en las opciones avanzadas. Incluye pantallas de carga y fondo para la consola.
 - [costlyclick/dsamp](https://github.com/costlyclick/dsamp) - DS Amp
 - [Thang1191/MikuPlymouth](https://github.com/Thang1191/MikuPlymouth) - Dynamic Miku Plymouth Theme that rotates every boot
 - [carafe-nx/carafe](https://github.com/carafe-nx/carafe) - Desktop app that turns Windows games into Switch apps
