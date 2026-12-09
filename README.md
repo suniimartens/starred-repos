@@ -51,6 +51,7 @@
 
 ## C 
 
+- [abdiCobos/DivaExtendRecomp](https://github.com/abdiCobos/DivaExtendRecomp) - Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del
 - [carafe-nx/carafe](https://github.com/carafe-nx/carafe) - Desktop app that turns Windows games into Switch apps
 - [Sycorlax/Meowdo](https://github.com/Sycorlax/Meowdo) - meowdo is a cute, keyboard-driven todo list with a cat sidekick. It lives in your terminal, supports tags, search, pinning, and remembers everything in ~/.local/share/meowdo/todos.txt
 - [p2r3/bareiron](https://github.com/p2r3/bareiron) - Minimalist Minecraft server for memory-restrictive embedded systems
@@ -112,7 +113,7 @@
 
 ## GLSL 
 
-- [Reckobot/Rudimentary](https://github.com/Reckobot/Rudimentary) - A PS1 Styled Minecraft Shader.
+- [reckomc/Rudimentary](https://github.com/reckomc/Rudimentary) - A PS1 Styled Minecraft Shader.
 
 ## Go 
 
@@ -223,7 +224,7 @@
 - [2l47/pony.town-antiafk](https://github.com/2l47/pony.town-antiafk) - An anti-AFK script for the game Pony Town and its derivatives.
 - [toolleeo/awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv) - The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files
 - [belangeo/pyo](https://github.com/belangeo/pyo) - Python DSP module
-- [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) - A User-Focused Photo & File Management System
+- [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) - A User-Focused Photo & File Organization System
 - [cicirello/generate-sitemap](https://github.com/cicirello/generate-sitemap) - Generate an XML sitemap for a GitHub Pages site using GitHub Actions
 - [Gemmstone/PyNGtuber](https://github.com/Gemmstone/PyNGtuber) - PNGtuber software made in Python and HTML
 - [pywebio/PyWebIO](https://github.com/pywebio/PyWebIO) - Write interactive web app in script way.
