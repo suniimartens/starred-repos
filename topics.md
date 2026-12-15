@@ -436,6 +436,7 @@
 
 ## others 
 
+- [KSP1Retooled/retooled](https://github.com/KSP1Retooled/retooled) - Public issue tracker for KSP Retooled
 - [abdiCobos/DivaExtendRecomp](https://github.com/abdiCobos/DivaExtendRecomp) - Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del
 - [LordShadow011/miku-teto-pppp-grub](https://github.com/LordShadow011/miku-teto-pppp-grub) - Tema para GRUB estilo visual novel con Miku y Teto. Teto aparece al elegir Linux, Miku al elegir Windows y las dos juntas en las opciones avanzadas. Incluye pantallas de carga y fondo para la consola.
 - [costlyclick/dsamp](https://github.com/costlyclick/dsamp) - DS Amp
