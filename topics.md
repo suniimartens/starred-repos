@@ -436,6 +436,9 @@
 
 ## others 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
+- [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
+- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
 - [KSP1Retooled/retooled](https://github.com/KSP1Retooled/retooled) - Public issue tracker for KSP Retooled
 - [abdiCobos/DivaExtendRecomp](https://github.com/abdiCobos/DivaExtendRecomp) - Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del
 - [LordShadow011/miku-teto-pppp-grub](https://github.com/LordShadow011/miku-teto-pppp-grub) - Tema para GRUB estilo visual novel con Miku y Teto. Teto aparece al elegir Linux, Miku al elegir Windows y las dos juntas en las opciones avanzadas. Incluye pantallas de carga y fondo para la consola.
