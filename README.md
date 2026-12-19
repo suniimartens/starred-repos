@@ -158,6 +158,7 @@
 
 ## Kotlin 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [knighthat/Kreate](https://github.com/knighthat/Kreate) - A multi-lingual, feature-rich & customizable music player. Supports multiple sources such as YouTube Music, OpenSubsonic, and local media
 - [aniyomiorg/aniyomi](https://github.com/aniyomiorg/aniyomi) - An app for manga and anime
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
@@ -247,6 +248,7 @@
 
 ## Rust 
 
+- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
 - [storytold/cadcraft](https://github.com/storytold/cadcraft) - CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust
 - [storytold/soundcraft](https://github.com/storytold/soundcraft) - SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust
 - [storytold/effectcraft](https://github.com/storytold/effectcraft) - EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
@@ -279,6 +281,7 @@
 
 ## TypeScript 
 
+- [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
 - [njiedev/miituber](https://github.com/njiedev/miituber) - Turn your Mii into a VTuber with webcam head tracking, voice-reactive lip sync, and transparent OBS capture.
 - [LCE-Hub/LCE-Emerald-Launcher](https://github.com/LCE-Hub/LCE-Emerald-Launcher) - The LCE Emerald Launcher
 - [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) - Pear 🍐 is extension for music player
