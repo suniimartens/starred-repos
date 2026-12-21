@@ -436,6 +436,7 @@
 
 ## others 
 
+- [NaGaa95/Vita3K-nx](https://github.com/NaGaa95/Vita3K-nx) - Experimental PlayStation Vita emulator for Switch 1 & 2
 - [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
 - [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
