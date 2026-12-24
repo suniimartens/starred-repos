@@ -53,6 +53,7 @@
 - [javascript](#javascript)
 - [jekyll](#jekyll)
 - [jekyll-theme](#jekyll-theme)
+- [jetpack-compose](#jetpack-compose)
 - [jquery](#jquery)
 - [kotlin](#kotlin)
 - [linux](#linux)
@@ -108,6 +109,7 @@
 
 ## android 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [knighthat/Kreate](https://github.com/knighthat/Kreate) - A multi-lingual, feature-rich & customizable music player. Supports multiple sources such as YouTube Music, OpenSubsonic, and local media
 - [aniyomiorg/aniyomi](https://github.com/aniyomiorg/aniyomi) - An app for manga and anime
 - [espeak-ng/espeak-ng](https://github.com/espeak-ng/espeak-ng) - eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.
@@ -345,12 +347,17 @@
 
 - [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) - Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.
 
+## jetpack-compose 
+
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
+
 ## jquery 
 
 - [themesberg/windows-95-ui-kit](https://github.com/themesberg/windows-95-ui-kit) - 💾   Windows 95 UI Kit made with Bootstrap 4 components
 
 ## kotlin 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
 
 ## linux 
@@ -432,12 +439,12 @@
 
 ## open-source 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) - A collective list of free APIs
 
 ## others 
 
 - [NaGaa95/Vita3K-nx](https://github.com/NaGaa95/Vita3K-nx) - Experimental PlayStation Vita emulator for Switch 1 & 2
-- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
 - [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
 - [KSP1Retooled/retooled](https://github.com/KSP1Retooled/retooled) - Public issue tracker for KSP Retooled
@@ -486,7 +493,7 @@
 - [microsoft/WSL](https://github.com/microsoft/WSL) - Windows Subsystem for Linux
 - [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) - The official repository of Mozilla's Firefox web browser.
 - [linexjlin/GPTs](https://github.com/linexjlin/GPTs) - leaked prompts of GPTs
-- [CodeWebChat/CWC](https://github.com/CodeWebChat/CWC) - Blazing fast AI coding
+- [CodeWebChat/CWC](https://github.com/CodeWebChat/CWC) - Blazing fast coder
 - [joshxviii/animalese-typing-desktop](https://github.com/joshxviii/animalese-typing-desktop) - A desktop version of my Animalese Typing Web Extension!
 - [joshxviii/animalese-typing](https://github.com/joshxviii/animalese-typing) - Animalese Typing extension for Chrome and Firefox
 - [OpenToolKit/CompressPDF](https://github.com/OpenToolKit/CompressPDF) - Fast in-browser PDF compressor
@@ -567,6 +574,7 @@
 
 ## privacy 
 
+- [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [vxfemboy/purrcrypt](https://github.com/vxfemboy/purrcrypt) - A fur-ociously secure encryption tool that encodes your secrets as adorable cat and dog sounds, using real elliptic curve cryptography with a playful disguise.
 - [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Google Chromium, sans integration with Google
 
