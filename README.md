@@ -211,6 +211,7 @@
 
 ## Python 
 
+- [aayush010904/cadence](https://github.com/aayush010904/cadence) - A lightweight, privacy-focused native Linux desktop client for YouTube Music built with GTK4, Libadwaita, and GStreamer with zero Electron or WebKitGTK overhead.
 - [papayuh/chatds](https://github.com/papayuh/chatds) - LLM running on the Nintendo DS
 - [IdreesInc/Monocraft](https://github.com/IdreesInc/Monocraft) - A monospaced programming font inspired by the Minecraft typeface
 - [subframe7536/maple-font](https://github.com/subframe7536/maple-font) - Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项
@@ -250,7 +251,7 @@
 
 ## Rust 
 
-- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
+- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - Equicord for Phoenix
 - [storytold/cadcraft](https://github.com/storytold/cadcraft) - CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust
 - [storytold/soundcraft](https://github.com/storytold/soundcraft) - SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust
 - [storytold/effectcraft](https://github.com/storytold/effectcraft) - EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
