@@ -414,6 +414,7 @@
 
 ## music 
 
+- [aayush010904/cadence](https://github.com/aayush010904/cadence) - A lightweight, privacy-focused native Linux desktop client for YouTube Music built with GTK4, Libadwaita, and GStreamer with zero Electron or WebKitGTK overhead.
 - [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) - Pear 🍐 is extension for music player
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 - [ritiek/piano-rs](https://github.com/ritiek/piano-rs) - A multiplayer piano using UDP sockets that can be played using computer keyboard, in the terminal.
@@ -446,7 +447,7 @@
 
 - [NaGaa95/Vita3K-nx](https://github.com/NaGaa95/Vita3K-nx) - Experimental PlayStation Vita emulator for Switch 1 & 2
 - [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
-- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - 
+- [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - Equicord for Phoenix
 - [KSP1Retooled/retooled](https://github.com/KSP1Retooled/retooled) - Public issue tracker for KSP Retooled
 - [abdiCobos/DivaExtendRecomp](https://github.com/abdiCobos/DivaExtendRecomp) - Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del
 - [LordShadow011/miku-teto-pppp-grub](https://github.com/LordShadow011/miku-teto-pppp-grub) - Tema para GRUB estilo visual novel con Miku y Teto. Teto aparece al elegir Linux, Miku al elegir Windows y las dos juntas en las opciones avanzadas. Incluye pantallas de carga y fondo para la consola.
