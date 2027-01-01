@@ -61,6 +61,7 @@
 - [mac](#mac)
 - [macos](#macos)
 - [markdown](#markdown)
+- [material-design](#material-design)
 - [microsoft](#microsoft)
 - [minecraft](#minecraft)
 - [mobile](#mobile)
@@ -110,6 +111,7 @@
 
 ## android 
 
+- [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) - Material Design YouTube Music client for Android, iOS and desktop
 - [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [knighthat/Kreate](https://github.com/knighthat/Kreate) - A multi-lingual, feature-rich & customizable music player. Supports multiple sources such as YouTube Music, OpenSubsonic, and local media
 - [aniyomiorg/aniyomi](https://github.com/aniyomiorg/aniyomi) - An app for manga and anime
@@ -358,6 +360,7 @@
 
 ## kotlin 
 
+- [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) - Material Design YouTube Music client for Android, iOS and desktop
 - [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
 
@@ -393,6 +396,10 @@
 - [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) - Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) - Community plugins list, theme list, and releases of Obsidian.
 
+## material-design 
+
+- [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) - Material Design YouTube Music client for Android, iOS and desktop
+
 ## microsoft 
 
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
@@ -415,6 +422,7 @@
 
 ## music 
 
+- [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) - Material Design YouTube Music client for Android, iOS and desktop
 - [aayush010904/cadence](https://github.com/aayush010904/cadence) - A lightweight, privacy-focused native Linux desktop client for YouTube Music built with GTK4, Libadwaita, and GStreamer with zero Electron or WebKitGTK overhead.
 - [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) - Pear 🍐 is extension for music player
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
