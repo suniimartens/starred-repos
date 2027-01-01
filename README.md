@@ -160,6 +160,7 @@
 
 ## Kotlin 
 
+- [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) - Material Design YouTube Music client for Android, iOS and desktop
 - [tempestian/Mewori](https://github.com/tempestian/Mewori) - A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads,
 - [knighthat/Kreate](https://github.com/knighthat/Kreate) - A multi-lingual, feature-rich & customizable music player. Supports multiple sources such as YouTube Music, OpenSubsonic, and local media
 - [aniyomiorg/aniyomi](https://github.com/aniyomiorg/aniyomi) - An app for manga and anime
