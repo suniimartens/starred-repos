@@ -454,6 +454,7 @@
 
 ## others 
 
+- [ZurrTum/Create-Fly](https://github.com/ZurrTum/Create-Fly) - Minecraft Create mod porting to fabric
 - [NaGaa95/Vita3K-nx](https://github.com/NaGaa95/Vita3K-nx) - Experimental PlayStation Vita emulator for Switch 1 & 2
 - [Equicord/Equicord](https://github.com/Equicord/Equicord) - The other cutest Discord client mod
 - [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) - Equicord for Phoenix
